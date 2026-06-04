@@ -1,0 +1,19 @@
+[project]
+name = "ai-employee-watcher"
+version = "0.1.0"
+description = "Filesystem watcher for Personal AI Employee - Hackathon 0"
+requires-python = ">=3.13"
+dependencies = [
+    "watchdog>=4.0.0",
+    "python-dotenv>=1.0.0",
+    "loguru>=0.7.0",
+    "google-auth>=2.0.0",
+    "google-auth-oauthlib>=1.0.0",
+    "google-api-python-client>=2.0.0",
+    "playwright>=1.40.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]

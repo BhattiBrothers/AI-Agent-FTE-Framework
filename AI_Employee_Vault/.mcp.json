@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\Umer Bhatti\\Documents\\Hackathons\\Hackathon0\\mcp-servers\\email-mcp\\server.py"
+      ],
+      "env": {
+        "VAULT_PATH": "C:\\Users\\Umer Bhatti\\Documents\\Hackathons\\Hackathon0\\AI_Employee_Vault",
+        "CREDENTIALS_DIR": "C:\\Users\\Umer Bhatti\\Documents\\Hackathons\\Hackathon0\\watcher\\credentials"
+      }
+    },
+    "odoo": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\Umer Bhatti\\Documents\\Hackathons\\Hackathon0\\mcp-servers\\odoo-mcp\\server.py"
+      ],
+      "env": {
+        "ODOO_URL": "http://localhost:8069",
+        "ODOO_DB": "odoo_db",
+        "ODOO_USERNAME": "admin",
+        "ODOO_PASSWORD": "admin"
+      }
+    }
+  }
+}

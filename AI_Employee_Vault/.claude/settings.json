@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"C:\\Users\\Umer Bhatti\\Documents\\Hackathons\\Hackathon0\\AI_Employee_Vault\\.claude\\hooks\\post_write_hook.py\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"C:\\Users\\Umer Bhatti\\Documents\\Hackathons\\Hackathon0\\AI_Employee_Vault\\.claude\\hooks\\stop_hook.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

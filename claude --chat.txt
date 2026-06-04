@@ -1,0 +1,72 @@
+claude --resume 1f435267-3efd-4067-966d-a28f74a9bb0f
+claude --resume 1f435267-3efd-4067-966d-a28f74a9bb0f
+
+Bronze Tier:
+
+▎ Ek AI Employee banaya hai jo tumhara kaam khud karta hai - 24/7, bina
+  ruke.
+
+  ▎ Koi file/task aao → AI detect karta hai → Plan banata hai → Tumse
+  permission maangta hai → Kaam karta hai → Dashboard update karta hai.
+
+  ---
+  4 Parts Hain Is System Ke
+
+  1. The Brain - Claude Code
+  Yeh AI hai jo sochta hai. Files padhta hai, plan banata hai, decisions
+  leta hai. Company Handbook ke rules follow karta hai.
+
+  2. The Eyes - Filesystem Watcher
+  Python script hai jo background mein chalta rehta hai. Jab bhi Inbox
+  folder mein koi file aaye - woh instantly detect karta hai aur Claude ko
+  batata hai.
+
+  3. The Memory/Dashboard - Obsidian
+  Yeh tumhara interface hai. Yahan dashboard hai, plans hain, pending
+  approvals hain. Sab kuch local hai - koi cloud nahi, privacy safe hai.
+
+  4. Human Control - Approval System
+  AI koi bhi sensitive kaam khud nahi karta. Pehle Pending_Approval mein
+  request likhta hai. Tum approve karo tab kaam hota hai.
+
+  ---
+  Flow Ek Line Mein
+
+  File Inbox mein → Watcher detect kare → Claude plan banaye →
+  Tumse approval maange → Tum approve karo → Done folder mein jaye →
+  Dashboard update
+
+  ---
+  Demo Ke Liye - Yeh 3 Cheezein Dikhao
+
+  1. Live File Drop (30 seconds)
+  - Obsidian open karo
+  - Explorer mein Inbox mein file daalo
+  - Watcher terminal mein live detect karo
+  - Obsidian mein Needs_Action mein file dikhao
+
+  2. Claude Processing (1 minute)
+  - /process-inbox run karo
+  - Plans folder mein plan dikhao
+  - Pending_Approval mein request dikhao
+
+  3. Dashboard (10 seconds)
+  - Dashboard.md kholو
+  - Recent activity, counts, pending approval dikhao
+
+  ---
+  Kisi Ko Explain Karna Ho Toh
+
+  Technical banda ho toh:
+  ▎ "Ek local-first autonomous agent banaya hai. Claude Code reasoning
+  engine hai, Python watchdog perception layer hai, Obsidian GUI/memory hai.
+   File-based HITL approval workflow implement kiya hai. Bronze tier
+  complete hai - foundation layer ready hai Silver ke liye."
+
+  Non-technical banda ho toh:
+  ▎ "Socho tumhara ek assistant hai jo hamesha on rehta hai. Tum use koi bhi
+   task do - file daalo - woh khud samajhta hai kya karna hai, plan banata
+  hai, aur jab koi important kaam ho toh tumse poochta hai. Sab kuch tumhare
+   computer pe hai, koi data bahar nahi jaata."
+--------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
